@@ -1,0 +1,148 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Information Table</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b55;
+        }
+
+        p {
+            text-align: center;
+            color: #555;
+        }
+
+        .table-container {
+            max-width: 900px;
+            margin: 30px auto;
+            overflow-x: auto;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        th {
+            background-color: #243b55;
+            color: white;
+            padding: 15px;
+        }
+
+        td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ddd;
+        }
+
+        tr:nth-child(even) {
+            background-color: #eef3f8;
+        }
+
+        tr:hover {
+            background-color: #d6e4f0;
+        }
+
+        .pass {
+            color: green;
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            color: #666;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Student Marks Record</h1>
+    <p>Academic Performance Report - 2026</p>
+
+    <div class="table-container">
+        <table>
+            <tr>
+                <th>Roll No.</th>
+                <th>Name</th>
+                <th>Course</th>
+                <th>HTML</th>
+                <th>CSS</th>
+                <th>Java</th>
+                <th>Result</th>
+            </tr>
+
+            <tr>
+                <td>101</td>
+                <td>Rahul</td>
+                <td>B.Tech</td>
+                <td>85</td>
+                <td>90</td>
+                <td>88</td>
+                <td class="pass">Pass</td>
+            </tr>
+
+            <tr>
+                <td>102</td>
+                <td>Priya</td>
+                <td>B.Tech</td>
+                <td>92</td>
+                <td>89</td>
+                <td>95</td>
+                <td class="pass">Pass</td>
+            </tr>
+
+            <tr>
+                <td>103</td>
+                <td>Aman</td>
+                <td>B.Tech</td>
+                <td>78</td>
+                <td>82</td>
+                <td>80</td>
+                <td class="pass">Pass</td>
+            </tr>
+
+            <tr>
+                <td>104</td>
+                <td>Neha</td>
+                <td>B.Tech</td>
+                <td>88</td>
+                <td>91</td>
+                <td>86</td>
+                <td class="pass">Pass</td>
+            </tr>
+
+            <tr>
+                <td>105</td>
+                <td>Arjun</td>
+                <td>B.Tech</td>
+                <td>75</td>
+                <td>80</td>
+                <td>79</td>
+                <td class="pass">Pass</td>
+            </tr>
+        </table>
+    </div>
+
+    <div class="footer">
+        <p>Created using HTML and CSS</p>
+        <p>© 2026 Student Record System</p>
+    </div>
+
+</body>
+</html>
